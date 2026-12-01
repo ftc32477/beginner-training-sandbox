@@ -5,7 +5,8 @@
 - **发布渠道**：GitHub Issue #36「向队员采集音游二次元角色喜好，统计并产出一份应援文案并提交到githubdov分支目录下」
 - **发布时间**：2026-12-01（UTC）
 - **触达对象**：仓库 12 名协作者
-- **关联文件**：[`survey.md`](./survey.md) ｜ [`stats.md`](./stats.md) ｜ [`cheer-copy.md`](./cheer-copy.md)
+- **关联文件**：[`survey.md`](./survey.md) ｜ [`stats.md`](./stats.md) ｜ [`cheer-copy.md`](./cheer-copy.md) ｜ [`cheer-copy-publish.md`](./cheer-copy-publish.md)
+- **二次核验**：2026-12-01 10:45 UTC 逐条复核评论区，6 条评论均来自 keeper bot，队员回复 0 条。
 
 ## 请求原文
 
@@ -58,4 +59,5 @@
 | 回收时间 | 用户名 | 有效条目 | 登记位置 |
 |----------|--------|----------|----------|
 | 2026-12-01 10:30 UTC | （核验） | 0 | Issue #36 共 4 条评论，均为 keeper-ftc32477[bot]；无队员回复 |
+| 2026-12-01 10:45 UTC | （二次核验） | 0 | 共 6 条评论，全部为 keeper-ftc32477[bot]（新增 2 条为 10:34 交付更新）；仍无队员回复 |
 | — | — | 0 | 暂无有效回收 |
